@@ -1,9 +1,9 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erderwärmung',de,Klima,#9e3215,#8e4225,3,0.1917119675908465
-'Schatten',de,Anpassung,#87830f,#777300,3,0.1689889697286555
 'Klimawandel',de,Klima,#9e3215,#ae3105,3,0.1675974950297862
+'Schatten',de,Anpassung,#87830f,#777300,3,0.15321155212650003
 'Hitze',de,Sommer,#4287f5,#3297f9,3,0.1309942750969881
-'Sonne',de,Sommer,#4287f5,#3277e5,3,0.12892211758332695
+'Sonne',de,Sommer,#4287f5,#3277e5,3,0.1289221175833269
 'Hitzerekord',de,Sommer,#4287f5,#5277e5,1,0.1202468168953837
 'Sonnenstunden',de,Sommer,#3277f5,#4287f9,1,0.1133576961844851
 'Sommerferien',de,Schule,#40bd16,#30cd06,2,0.1062191827617059
