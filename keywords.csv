@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erderwärmung',de,Klima,#9e3215,#8e4225,3,0.1743378944480229
+'Schatten',de,Anpassung,#87830f,#777300,3,0.16832604120245193
 'Klimawandel',de,Klima,#9e3215,#ae3105,3,0.1675974950297862
-'Schatten',de,Anpassung,#87830f,#777300,3,0.149409823339783
 'Hitze',de,Sommer,#4287f5,#3297f9,3,0.1305202778646979
 'Sonne',de,Sommer,#4287f5,#3277e5,3,0.1289221175833269
 'Gewitter',de,Sommer,#4287f5,#3297e5,3,0.1165666765166711
@@ -11,7 +11,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzerekord',de,Sommer,#4287f5,#5277e5,1,0.1022097943610761
 'Freibad',de,Anpassung,#87830f,#779300,2,0.101355426371958
 'Sonnencreme',de,Anpassung,#87830f,#77731f,2,0.0723525599321528
-'Hitzefrei',de,Schule,#40bd16,#50ad26,1,0.04574174463511653
+'Hitzefrei',de,Schule,#40bd16,#50ad26,1,0.0457417446351165
 'Sonnenstich',de,Sommer,#4287f5,#5297e5,1,0.0116172788307006
 'Siesta',de,Anpassung,#87830f,#97931f,1,0.0098481161798175
 'Hitzetod',de,Sommer,#4287f5,#5277f9,1,0.0050579689178191
