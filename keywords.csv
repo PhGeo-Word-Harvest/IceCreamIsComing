@@ -1,15 +1,15 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Erderwärmung',de,Klima,#9e3215,#8e4225,3,0.17659040159007902
+'Erderwärmung',de,Klima,#9e3215,#8e4225,3,0.176590401590079
 'Klimawandel',de,Klima,#9e3215,#ae3105,3,0.1675974950297862
 'Schatten',de,Anpassung,#87830f,#777300,3,0.1572657550220841
 'Hitze',de,Sommer,#4287f5,#3297f9,3,0.1259317682572442
 'Sonne',de,Sommer,#4287f5,#3277e5,3,0.1190966394912824
 'Gewitter',de,Sommer,#4287f5,#3297e5,3,0.1165666765166711
 'Sonnenstunden',de,Sommer,#3277f5,#4287f9,1,0.1133576961844851
-'Sommerferien',de,Schule,#40bd16,#30cd06,2,0.1062191827617059
 'Eiscreme',de,Anpassung,#87830f,#977300,2,0.1049542709683982
 'Hitzerekord',de,Sommer,#4287f5,#5277e5,1,0.1022097943610761
 'Freibad',de,Anpassung,#87830f,#779300,2,0.101355426371958
+'Sommerferien',de,Schule,#40bd16,#30cd06,2,0.09523690534745001
 'Sonnencreme',de,Anpassung,#87830f,#77731f,2,0.0561754888009803
 'Hitzefrei',de,Schule,#40bd16,#50ad26,1,0.0457417446351165
 'Sonnenstich',de,Sommer,#4287f5,#5297e5,1,0.0116172788307006
