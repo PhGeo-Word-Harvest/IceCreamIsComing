@@ -6,12 +6,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sonne',de,Sommer,#4287f5,#3277e5,3,0.1190966394912824
 'Gewitter',de,Sommer,#4287f5,#3297e5,3,0.1165666765166711
 'Sonnenstunden',de,Sommer,#3277f5,#4287f9,1,0.1133576961844851
-'Eiscreme',de,Anpassung,#87830f,#977300,2,0.1049542709683982
 'Hitzerekord',de,Sommer,#4287f5,#5277e5,1,0.1022097943610761
 'Freibad',de,Anpassung,#87830f,#779300,2,0.101355426371958
+'Eiscreme',de,Anpassung,#87830f,#977300,1,0.08921158032313846
 'Sommerferien',de,Schule,#40bd16,#30cd06,2,0.0859019245453324
 'Sonnencreme',de,Anpassung,#87830f,#77731f,2,0.0561754888009803
-'Hitzefrei',de,Schule,#40bd16,#50ad26,1,0.028477062511540863
+'Hitzefrei',de,Schule,#40bd16,#50ad26,1,0.0284770625115408
 'Sonnenstich',de,Sommer,#4287f5,#5297e5,1,0.0116172788307006
 'Siesta',de,Anpassung,#87830f,#97931f,1,0.0089709587528448
 'Hitzetod',de,Sommer,#4287f5,#5277f9,1,0.0026402913874071
